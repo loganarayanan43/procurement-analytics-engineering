@@ -84,7 +84,7 @@ def verify_powerbi():
                     table,field = ref.split('.',1)
                     check(table in tables and field in (actual_cols.get(table,set())|measures.get(table,set())), f'{p}: resolved {table}.{field}')
     check(visual_total == 45, f'Power BI report has {visual_total} visuals (expected 45)')
-    check((ROOT/'docs/images/prescriptive-analysis-preview.png').is_file(), 'prescriptive design preview image exists')
+    check((ROOT/'docs/images/prescriptive-analysis-preview.svg').is_file(), 'prescriptive design preview image exists')
     for r in bim['model'].get('relationships',[]):
         check(r['fromColumn'] in actual_cols.get(r['fromTable'],set()) and r['toColumn'] in actual_cols.get(r['toTable'],set()),f"relationship {r['fromTable']}->{r['toTable']} resolves")
 
