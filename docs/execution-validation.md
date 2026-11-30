@@ -38,7 +38,7 @@ Record the following checks in a short checklist and capture actual Desktop scre
 5. Save and reopen the `.pbip`, confirm the fourth page persists, then capture an **actual screenshot from Power BI Desktop**, not a generated mockup.
 6. Capture a small evidence note stating local Desktop version, date, dataset refresh time, whether the refresh succeeded, and which observations support the agency priority table. Do not publish account credentials or connection secrets.
 
-The preview at `docs/images/prescriptive-analysis-preview.png` is a **design preview only**. Replace it with a genuine Desktop screenshot only after step 2 passes and label it accordingly.
+The preview at `docs/images/prescriptive-analysis-preview.png` is a **design preview only**. Replace it with a genuine Desktop screenshot only after step 2 passes and label it accordingly. The GitHub Actions static-validation run is successful, but the BigQuery workflow has not been run; no successful BigQuery/dbt evidence artifact currently exists.
 
 ## 3. Optional GitHub Actions BigQuery run
 
