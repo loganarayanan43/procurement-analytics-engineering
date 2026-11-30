@@ -30,11 +30,11 @@ For fresh execution evidence, run `dbt build` in the configured environment and 
 
 ## Report evidence
 
-The three images are cropped versions of supplied desktop screenshots. They are historical captures, not fresh exports after packaging. The overview retains the original source-note formatting. The competition capture was taken while its table was selected, and its original Power BI filter pane still showed an `agency_role` filter. Verify the final report configuration before replacing these with final exports.
+The three original dashboard images are cropped versions of supplied Power BI Desktop screenshots. They are historical captures, not fresh exports after the fourth-page update. The fourth image is a design preview, not a genuine Desktop capture. The overview retains the original source-note formatting. The competition capture was taken while its table was selected, and its original Power BI filter pane still showed an `agency_role` filter. Verify the final report configuration before replacing these with final exports.
 
 ## Added Power BI project
 
-The supplied improved PBIP archive contains a legacy report.json report and a model.bim semantic model. The package retains their original bytes and excludes the 103,481,344-byte imported cache. JSON syntax and relative report/model paths were checked. The current committed project contains four pages, 17 DAX measures, four business tables, and two hidden automatic date tables. Power BI Desktop opening, rendering, refresh, and interactions remain untested here. Screenshots show the earlier layout.
+The supplied PBIP uses the report.json report definition and model.bim semantic model. The original imported cache is excluded from the public GitHub repository. JSON syntax, relative report/model paths, all four page definitions, visual field references, relationships, and DAX measure names were checked by the static validator. The committed project contains four pages, 17 DAX measures, four business tables, and two hidden automatic date tables. The original three screenshots are historical captures; the fourth is a design preview. Power BI Desktop opening, rendering, refresh, and interactions remain untested.
 
 ## Prescriptive validation status
 
