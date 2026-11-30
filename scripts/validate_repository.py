@@ -140,7 +140,7 @@ def verify_docs():
             check(dest.is_file(), f'{f}: linked {relative} exists')
     source=(ROOT/'README.md').read_text(encoding='utf-8-sig')
     check('docs/images/prescriptive-analysis-preview.svg' in source, 'README links prescriptive image')
-    check('not a live Power BI' in source.lower() or 'not a Power BI Desktop' in source, 'README labels preview as non-live')
+    check('schematic layout previews' in source.lower() and 'not fresh power bi desktop captures' in source.lower(), 'README labels page previews as schematic, not live Desktop captures')
 
 
 def main():
