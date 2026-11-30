@@ -35,7 +35,7 @@ Power BI uses single-direction, one-to-many relationships from the dimensions to
 
 The source includes **12 SQL models**, **11 singular SQL tests**, and generic key/relationship tests in `models/marts/marts.yml`. See [validation notes](docs/validation.md) for what has and has not been verified.
 
-The project includes checks for expected record count and obligation-total reconciliation. Both were reported as passing for the 500,000-action model. These checks help detect lost or duplicated actions and changes to financial totals during transformation.
+The project includes checks for expected record count and obligation-total reconciliation. These checks were reported as passing in the earlier project work; a fresh BigQuery run for the current repository commit has not yet been recorded. They help detect lost or duplicated actions and changes to financial totals during transformation.
 
 Offer-count missingness is retained as missing data rather than treated as zero. This distinction matters because an unreported offer count does not mean that no offers were received.
 
