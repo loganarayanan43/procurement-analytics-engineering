@@ -18,7 +18,7 @@ IMPROVEMENTS
 - Daily trend explicitly sorted by date ascending.
 - Shorter visual field labels, readable table styling and consistent spacing.
 - Source, sampling and interpretation notes on every page.
-- Original Top 10 filters, nine DAX measures and source queries preserved.
+- Original Top 10 filters, nine original DAX measures and source queries preserved; eight additional prescriptive DAX measures added.
 
 HOW TO USE
 Select an agency in the dropdown; use its clear-selection control to reset.
@@ -31,8 +31,8 @@ single-offer share uses only actions with one or more offers.
 
 VALIDATION AND LIMITS
 The project was reconstructed from the uploaded PBIX. All 6 model tables
-(including 2 hidden date tables), 62 columns, 9 measure expressions, 4 source
-queries and the decompressed imported cache were checked against the original.
+(including 2 hidden date tables), 62 columns, 9 original measure expressions, 4 source
+queries and the decompressed imported cache were checked against the original. Eight prescriptive DAX measures were then added to the fact table.
 Original chart filters, visual field references and page bounds were checked.
 Power BI Desktop is not available in this environment, so native opening,
 rendering, cache restoration and interactive behaviour have NOT been tested.
