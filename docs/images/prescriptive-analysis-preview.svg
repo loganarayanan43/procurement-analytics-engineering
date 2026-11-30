@@ -1,63 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1168" height="659" viewBox="0 0 1168 659">
-<rect width="1168" height="659" fill="#FFFFFF"/>
-<g font-family="Segoe UI, Arial, sans-serif">
-  <!-- KPI cards, aligned to the first report page -->
-  <g fill="#FFFFFF" stroke="#E6E6E6" stroke-width="1">
-    <rect x="0.5" y="0.5" width="291" height="103"/>
-    <rect x="292.5" y="0.5" width="291" height="103"/>
-    <rect x="584.5" y="0.5" width="291" height="103"/>
-    <rect x="876.5" y="0.5" width="291" height="103"/>
-  </g>
-  <g fill="#777777" font-size="15" text-anchor="middle">
-    <text x="146" y="31">Model Total Actions</text>
-    <text x="438" y="31">Model Offer Count Coverage</text>
-    <text x="730" y="31">Model Single Offer Share</text>
-    <text x="1022" y="31">Prescriptive Offer Data Gap</text>
-  </g>
-  <g fill="#222222" font-size="24" font-weight="700" text-anchor="middle">
-    <text x="146" y="70">500K</text>
-    <text x="438" y="70">34.44%</text>
-    <text x="730" y="70">36.10%</text>
-    <text x="1022" y="70">65.56%</text>
-  </g>
-
-  <!-- Rule notes use the same simple blue text treatment as the report -->
-  <g fill="#003B70" font-size="13">
-    <text x="24" y="132">01  Offer completeness &lt;70%  →  Check source reporting</text>
-    <text x="596" y="132">02  Single offers ≥50%  →  Review solicitations</text>
-    <text x="24" y="159">03  Lead supplier share ≥35%  →  Review sourcing concentration</text>
-    <text x="596" y="159">04  Reductions ≥20% of increases  →  Review modifications</text>
-  </g>
-
-  <!-- White table panel and restrained dividers match the other page captures -->
-  <rect x="1" y="184" width="1166" height="426" fill="#FFFFFF" stroke="#E6E6E6"/>
-  <text x="16" y="207" fill="#222222" font-size="15" font-weight="700">Awarding agency | prioritized review decisions</text>
-  <line x1="12" y1="224" x2="1156" y2="224" stroke="#E6E6E6"/>
-  <g fill="#003B70" font-size="10.5" font-weight="700">
-    <text x="16" y="252">AWARDING AGENCY</text>
-    <text x="224" y="252">ACTIONS</text>
-    <text x="294" y="252">PRIORITY</text>
-    <text x="376" y="252">REVIEW SIGNAL</text>
-    <text x="544" y="252">OFFER COVERAGE</text>
-    <text x="668" y="252">SINGLE-OFFER SHARE</text>
-    <text x="810" y="252">NEXT ACTION</text>
-  </g>
-  <line x1="12" y1="267" x2="1156" y2="267" stroke="#AFAFAF"/>
-  <text x="584" y="297" fill="#777777" font-size="13" font-style="italic" text-anchor="middle">Agency-level recommendations populate after Power BI model evaluation</text>
-  <g stroke="#F0F0F0">
-    <line x1="12" y1="323" x2="1156" y2="323"/>
-    <line x1="12" y1="365" x2="1156" y2="365"/>
-    <line x1="12" y1="407" x2="1156" y2="407"/>
-    <line x1="12" y1="449" x2="1156" y2="449"/>
-    <line x1="12" y1="491" x2="1156" y2="491"/>
-    <line x1="12" y1="533" x2="1156" y2="533"/>
-  </g>
-  <g fill="#003B70" font-size="12.5">
-    <text x="16" y="570">HIGH / MEDIUM / MONITOR  •  Minimum sample sizes apply  •  Apply procurement context before acting</text>
-  </g>
-  <g fill="#777777" font-size="11.5">
-    <text x="16" y="594">Design preview only — not an exported Power BI screenshot. Agency-level recommendations are not yet verified.</text>
-    <text x="16" y="640" font-size="10.5">Source: 500,000-action nonrandom Sep 2025 extract. Obligations are not payments; a single offer does not establish misconduct.</text>
-  </g>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><rect width="1600" height="900" fill="#F2F5F9"/><text x="24" y="57" font-family="Segoe UI,Arial,sans-serif" font-size="36" font-weight="700" fill="#142D4E" text-anchor="start">Prescriptive Analysis | Action Priorities</text><text x="24" y="91" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#52647A" text-anchor="start">Rule-based agency triage · Decision support, not a compliance or savings score</text><rect x="1200" y="24" width="376" height="80" rx="10" fill="#FFFFFF" stroke="#E1E7EF"/><text x="1220" y="51" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#142D4E" text-anchor="start">Filter by awarding agency</text><rect x="1220" y="64" width="336" height="26" rx="4" fill="#FFFFFF" stroke="#C9D2DC"/><text x="1232" y="82" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#777777" text-anchor="start">All</text><path d="M1537 74 l8 8 l8 -8" fill="none" stroke="#777" stroke-width="1.5"/><rect x="24" y="128" width="376" height="110" rx="10" fill="#FFFFFF" stroke="#E1E7EF"/><text x="40" y="157" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#142D4E" text-anchor="start">Contract actions</text><text x="42" y="214" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="600" fill="#142D4E" text-anchor="start">500K</text>
+ <rect x="416" y="128" width="376" height="110" rx="10" fill="#FFFFFF" stroke="#E1E7EF"/><text x="432" y="157" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#142D4E" text-anchor="start">Offer-count coverage</text><text x="434" y="214" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="600" fill="#008C87" text-anchor="start">34.44%</text>
+ <rect x="24" y="252" width="376" height="110" rx="10" fill="#FFFFFF" stroke="#E1E7EF"/><text x="40" y="281" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#142D4E" text-anchor="start">Single-offer share</text><text x="42" y="338" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="600" fill="#D97732" text-anchor="start">36.10%</text>
+ <rect x="416" y="252" width="376" height="110" rx="10" fill="#FFFFFF" stroke="#E1E7EF"/><text x="432" y="281" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#142D4E" text-anchor="start">Offer data gap</text><text x="434" y="338" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="600" fill="#142D4E" text-anchor="start">65.56%</text>
+ <rect x="808" y="128" width="376" height="110" rx="10" fill="#FFFFFF" stroke="#E1E7EF"/><text x="824" y="155" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#008C87" text-anchor="start">01</text><text x="860" y="155" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#142D4E" text-anchor="start">Offer data completeness</text><text x="824" y="185" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#52647A" text-anchor="start">Coverage below 70% → audit missing / invalid counts</text>
+ <rect x="1200" y="128" width="376" height="110" rx="10" fill="#FFFFFF" stroke="#E1E7EF"/><text x="1216" y="155" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#008C87" text-anchor="start">02</text><text x="1252" y="155" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#142D4E" text-anchor="start">Single-offer review</text><text x="1216" y="185" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#52647A" text-anchor="start">Share ≥50% with coverage ≥70% → sample tenders</text>
+ <rect x="808" y="252" width="376" height="110" rx="10" fill="#FFFFFF" stroke="#E1E7EF"/><text x="824" y="279" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#008C87" text-anchor="start">03</text><text x="860" y="279" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#142D4E" text-anchor="start">Supplier concentration</text><text x="824" y="309" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#52647A" text-anchor="start">Leading supplier ≥35% → review category sourcing</text>
+ <rect x="1200" y="252" width="376" height="110" rx="10" fill="#FFFFFF" stroke="#E1E7EF"/><text x="1216" y="279" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#008C87" text-anchor="start">04</text><text x="1252" y="279" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#142D4E" text-anchor="start">Funding adjustments</text><text x="1216" y="309" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#52647A" text-anchor="start">Reductions ≥20% of increases → review changes</text>
+ <rect x="24" y="386" width="1552" height="416" rx="10" fill="#FFFFFF" stroke="#E1E7EF"/><text x="42" y="420" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#142D4E" text-anchor="start">Awarding agency | prioritized review decisions</text>
+ <rect x="40" y="436" width="1520" height="48" rx="0" fill="#142D4E" stroke="#142D4E"/><text x="48" y="463" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">Awarding agency</text><text x="348" y="463" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">Priority</text><text x="468" y="463" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">Primary signal</text><text x="718" y="463" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">Coverage</text><text x="898" y="463" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">Single-offer share</text><text x="1108" y="463" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">Recommended next step</text>
+ <rect x="40" y="500" width="1520" height="250" rx="0" fill="#F3F7FA" stroke="#E1E7EF"/>
+ <text x="800" y="610" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#52647A" text-anchor="middle">Agency-level review results populate after Power BI refresh</text>
+ <text x="800" y="642" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#52647A" text-anchor="middle">No agency priorities or risk findings are simulated in this design preview.</text><text x="24" y="844" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#52647A" text-anchor="start">Priorities are rule-based triage prompts, not compliance findings or verified savings. Validate thresholds with procurement stakeholders.</text><text x="24" y="878" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#65758B" text-anchor="start">Source: USAspending | Nonrandom 500,000-action extract, 10–30 Sep 2025 | Refresh the report to calculate current agency-level recommendations.</text><text x="1576" y="878" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#7A8796" text-anchor="end">LAYOUT PREVIEW · NOT A DESKTOP CAPTURE</text></svg>

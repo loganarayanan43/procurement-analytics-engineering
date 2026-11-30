@@ -30,11 +30,11 @@ For fresh execution evidence, run `dbt build` in the configured environment and 
 
 ## Report evidence
 
-The three original dashboard images are cropped versions of supplied Power BI Desktop screenshots. They are historical captures, not fresh exports after the fourth-page update. The fourth image is a design preview, not a genuine Desktop capture. The overview retains the original source-note formatting. The competition capture was taken while its table was selected, and its original Power BI filter pane still showed an `agency_role` filter. Verify the final report configuration before replacing these with final exports.
+The original three PNG dashboard screenshots are historical Power BI Desktop captures of the earlier layouts. Four new SVGs in the README are schematic previews of the updated page-specific layouts; they are not exported from Power BI Desktop. Native opening, rendering, refresh, and interaction behaviour remain unverified until checked in Desktop.
 
 ## Added Power BI project
 
-The supplied PBIP uses the report.json report definition and model.bim semantic model. The original imported cache is excluded from the public GitHub repository. JSON syntax, relative report/model paths, all four page definitions, visual field references, relationships, and DAX measure names were checked by the static validator. The committed project contains four pages, 17 DAX measures, four business tables, and two hidden automatic date tables. The original three screenshots are historical captures; the fourth is a design preview. Power BI Desktop opening, rendering, refresh, and interactions remain untested.
+The supplied PBIP uses the report.json report definition and model.bim semantic model. The original imported cache is excluded from the public GitHub repository. JSON syntax, relative report/model paths, all four page definitions, visual field references, relationships, DAX measure names, page-specific layout coordinates, and embedded visual positions are checked by the static validator. The committed project contains four pages, 17 DAX measures, four business tables, and two hidden automatic date tables. The original three screenshots are historical captures; the fourth is a design preview. Power BI Desktop opening, rendering, refresh, and interactions remain untested.
 
 ## Prescriptive validation status
 

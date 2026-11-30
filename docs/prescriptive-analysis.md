@@ -59,7 +59,7 @@ order by case priority when 'HIGH' then 0 else 1 end,
 
 ## How this fits Power BI
 
-The shipped PBIP now contains a fourth **Prescriptive Analysis** page with DAX-based agency priorities and recommendations. It uses the existing imported fact and agency dimensions, not the separate dbt review queue. The two implementations share review intent but are not a single shared implementation: SQL produces one row per triggered rule, while Power BI presents the highest-priority signal. Desktop rendering, interaction, and refresh have not been tested; the fourth-page image is a design preview rather than a genuine Power BI Desktop capture. See [execution validation](execution-validation.md).
+The shipped PBIP now contains a fourth **Prescriptive Analysis** page with a distinct decision-cockpit layout: a 2×2 KPI grid and a 2×2 rule-signal grid above the full-width agency review queue. It uses the existing imported fact and agency dimensions, not the separate dbt review queue. The two implementations share review intent but are not a single shared implementation: SQL produces one row per triggered rule, while Power BI presents the highest-priority signal. Desktop rendering, interaction, and refresh have not been tested; the fourth-page image is a design preview rather than a genuine Power BI Desktop capture. See [execution validation](execution-validation.md).
 
 ## Limitations and validation
 

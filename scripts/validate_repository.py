@@ -84,6 +84,47 @@ def verify_powerbi():
                     table,field = ref.split('.',1)
                     check(table in tables and field in (actual_cols.get(table,set())|measures.get(table,set())), f'{p}: resolved {table}.{field}')
     check(visual_total == 45, f'Power BI report has {visual_total} visuals (expected 45)')
+
+    # Page-specific layouts: verify both the report container and embedded PBIR position.
+    def verify_position(page_index, visual_index, expected):
+        visual = report['sections'][page_index]['visualContainers'][visual_index]
+        config = json.loads(visual['config'])
+        position = config.get('layouts', [{}])[0].get('position', {})
+        keys = ('x', 'y', 'width', 'height')
+        actual = {key: position.get(key) for key in keys}
+        outer = {key: visual.get(key) for key in keys}
+        check(actual == expected, f"{report['sections'][page_index]['displayName']}: visual {visual_index} embedded layout")
+        check(outer == expected, f"{report['sections'][page_index]['displayName']}: visual {visual_index} container layout")
+    # Page 1: executive KPI strip above two side-by-side charts.
+    verify_position(0, 7, {'x':24,'y':296,'width':720,'height':510})
+    verify_position(0, 8, {'x':764,'y':296,'width':812,'height':510})
+    # Page 2: full-width supplier ranking above four KPI cards.
+    verify_position(1, 7, {'x':24,'y':128,'width':1552,'height':520})
+    for visual_index, x in zip((3,4,5,6), (24,416,808,1200)):
+        verify_position(1, visual_index, {'x':x,'y':672,'width':376,'height':130})
+    # Page 3: vertical KPI rail beside the wide agency table.
+    verify_position(2, 7, {'x':416,'y':128,'width':1160,'height':678})
+    for visual_index, y in zip((3,4,5,6), (128,286,444,602)):
+        verify_position(2, visual_index, {'x':24,'y':y,'width':376,'height':142})
+    # Page 4: 2x2 KPI grid + 2x2 rule cards + full-width review queue.
+    verify_position(3, 7, {'x':24,'y':386,'width':1552,'height':416})
+    page4_kpis = (
+        {'x':24,'y':128,'width':376,'height':110}, {'x':416,'y':128,'width':376,'height':110},
+        {'x':24,'y':252,'width':376,'height':110}, {'x':416,'y':252,'width':376,'height':110})
+    for visual_index, expected in zip((3,4,5,6), page4_kpis):
+        verify_position(3, visual_index, expected)
+    page4_rules = (
+        {'x':808,'y':128,'width':376,'height':110}, {'x':1200,'y':128,'width':376,'height':110},
+        {'x':808,'y':252,'width':376,'height':110}, {'x':1200,'y':252,'width':376,'height':110})
+    for visual_index, expected in zip((10,11,12,13), page4_rules):
+        verify_position(3, visual_index, expected)
+    # Every visual must stay inside its page canvas.
+    for page in report['sections']:
+        for visual in page.get('visualContainers', []):
+            check(visual['x'] >= 0 and visual['y'] >= 0 and
+                  visual['x'] + visual['width'] <= int(page['width']) and
+                  visual['y'] + visual['height'] <= int(page['height']),
+                  f"{page['displayName']}: visual stays within canvas")
     check((ROOT/'docs/images/prescriptive-analysis-preview.svg').is_file(), 'prescriptive design preview image exists')
     for r in bim['model'].get('relationships',[]):
         check(r['fromColumn'] in actual_cols.get(r['fromTable'],set()) and r['toColumn'] in actual_cols.get(r['toTable'],set()),f"relationship {r['fromTable']}->{r['toTable']} resolves")

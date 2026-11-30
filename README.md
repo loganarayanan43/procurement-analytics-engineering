@@ -58,30 +58,33 @@ Amounts are obligations, not payments. Offer-count results describe only records
 
 ## Power BI report
 
-The current Power BI project includes **four pages**. The first three screenshots below show the earlier Desktop layout. The fourth-page preview now follows the same white canvas, light-grey separators, dark-blue labels, and Power BI blue accents. It remains a **design preview**, not a Power BI Desktop capture or evidence of successful refresh.
+The report has **four different analytical layouts**. Each page uses the same visual design system — a 1600 × 900 canvas, light-grey background, navy headings, teal/orange accents, white panels, consistent typography, and an awarding-agency filter — but the layout is selected for the question that page answers. The four images below are schematic layout previews, not fresh Power BI Desktop captures.
 
-1. **Procurement Overview** — action and obligation totals, agency funding increases, and daily funding changes.
-2. **Supplier Analysis** — supplier-level funding and top-supplier concentration.
-3. **Competition & Data Quality** — offer-count coverage and single-offer metrics by agency.
-4. **Prescriptive Analysis** — agency review priorities, rule-based warning signals, and recommended analyst follow-ups calculated using DAX measures.
+### 1. Procurement Overview — executive summary
 
-### Procurement Overview
+Four headline KPIs sit above two side-by-side visuals: agency funding ranking and daily funding movement.
 
-![Procurement Overview](docs/images/procurement-overview.png)
+![Procurement Overview layout preview](docs/images/procurement-overview-layout.svg)
 
-### Supplier Analysis
+### 2. Supplier Analysis — chart-led
 
-![Supplier Analysis](docs/images/supplier-analysis.png)
+A full-width top-10 supplier ranking chart leads the page; four supplier and funding KPIs sit in a horizontal strip beneath it.
 
-### Competition & Data Quality
+![Supplier Analysis layout preview](docs/images/supplier-analysis-layout.svg)
 
-![Competition & Data Quality](docs/images/competition-data-quality.png)
+### 3. Competition & Data Quality — table-led
 
-### Prescriptive Analysis — Page 4 (design preview)
+Four offer-quality KPIs form a vertical rail on the left, beside a wide agency comparison table on the right.
 
-![Prescriptive Analysis design preview — not a live Power BI screenshot](docs/images/prescriptive-analysis-preview.svg)
+![Competition & Data Quality layout preview](docs/images/competition-data-quality-layout.svg)
 
-*The fourth page is included in the updated PBIP. This image is a design preview, not a verified Power BI Desktop screenshot. Desktop opening, rendering, calculations, and refresh remain untested.*
+### 4. Prescriptive Analysis — decision cockpit
+
+A 2×2 KPI grid and a 2×2 rule-signal grid sit above a full-width agency review queue. Agency-level results populate after Power BI recalculates the DAX measures; the preview does not invent review findings.
+
+![Prescriptive Analysis layout preview](docs/images/prescriptive-analysis-preview.svg)
+
+*The PBIP report definition is updated with these page-specific positions. The SVGs are design previews, not proof that Power BI Desktop has opened, rendered, refreshed, or tested the report. Native Desktop validation remains separate.*
 
 ## Findings and implications
 
@@ -169,7 +172,7 @@ The original models and tests are preserved. SQL reporting summaries remain usef
 - Obligations are not the same as cash payments.
 - Offer counts are missing for most actions, which limits competition analysis.
 - Funding concentration and offer-count metrics are descriptive. They do not establish waste, poor performance, or misconduct.
-- The prescriptive image is a design preview. The new page has not been verified by opening and refreshing the PBIP in Power BI Desktop.
+- The four page images are schematic layout previews. The PBIP has not yet been verified by opening and refreshing it in Power BI Desktop.
 
 ## Tools
 

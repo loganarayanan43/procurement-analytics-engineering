@@ -12,9 +12,12 @@ if you want to retain the existing imported snapshot. Refreshing uses the
 original Google BigQuery queries and requires your existing source access.
 
 IMPROVEMENTS
-- Four consistently styled 1600 x 900 report pages.
-- Clear titles, readable typography, white panels and navy/teal/orange colours.
-- Four KPI cards on every page and an awarding-agency dropdown per page.
+- Four distinct 1600 x 900 page layouts with one shared design system.
+- Procurement Overview: four KPI cards above agency funding and daily movement charts.
+- Supplier Analysis: full-width top-10 supplier chart above a horizontal KPI strip.
+- Competition & Data Quality: vertical KPI rail beside a wide agency comparison table.
+- Prescriptive Analysis: 2x2 KPI grid and 2x2 rule-signal grid above the agency review queue.
+- Shared navy typography, teal/orange accents, light-grey canvas, white panels and agency filter styling.
 - Daily trend explicitly sorted by date ascending.
 - Shorter visual field labels, readable table styling and consistent spacing.
 - Source, sampling and interpretation notes on every page.
@@ -46,7 +49,7 @@ PRESCRIPTIVE ANALYSIS (NEW FOURTH PAGE)
 - The page uses the original BigQuery fact table and is intended to show recommendations after Power BI Desktop recalculates them.
 - Rules cover offer-count completeness, high single-offer proportions with sufficient coverage, supplier concentration, and high funding reductions.
 - Suggested action and priority are NOT compliance findings or verified savings. The page uses illustrative triage thresholds.
-- Screenshot/preview is a designed representation using verified report-level totals; not a live Power BI capture or proof of successful Desktop refresh.
+- Four SVG page previews are schematic design references, not live Power BI captures or proof of successful Desktop refresh.
 - The separate dbt BigQuery view in GitHub is optional and not required by this page; the DAX measures implement equivalent review intent.
 
 REPEATABLE VALIDATION
