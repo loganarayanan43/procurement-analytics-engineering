@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1168" height="659" viewBox="0 0 1168 659">
+<rect width="1168" height="659" fill="#FFFFFF"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+  <!-- KPI cards, aligned to the first report page -->
+  <g fill="#FFFFFF" stroke="#E6E6E6" stroke-width="1">
+    <rect x="0.5" y="0.5" width="291" height="103"/>
+    <rect x="292.5" y="0.5" width="291" height="103"/>
+    <rect x="584.5" y="0.5" width="291" height="103"/>
+    <rect x="876.5" y="0.5" width="291" height="103"/>
+  </g>
+  <g fill="#777777" font-size="15" text-anchor="middle">
+    <text x="146" y="31">Model Total Actions</text>
+    <text x="438" y="31">Model Offer Count Coverage</text>
+    <text x="730" y="31">Model Single Offer Share</text>
+    <text x="1022" y="31">Prescriptive Offer Data Gap</text>
+  </g>
+  <g fill="#222222" font-size="24" font-weight="700" text-anchor="middle">
+    <text x="146" y="70">500K</text>
+    <text x="438" y="70">34.44%</text>
+    <text x="730" y="70">36.10%</text>
+    <text x="1022" y="70">65.56%</text>
+  </g>
+
+  <!-- Rule notes use the same simple blue text treatment as the report -->
+  <g fill="#003B70" font-size="13">
+    <text x="24" y="132">01  Offer completeness &lt;70%  →  Check source reporting</text>
+    <text x="596" y="132">02  Single offers ≥50%  →  Review solicitations</text>
+    <text x="24" y="159">03  Lead supplier share ≥35%  →  Review sourcing concentration</text>
+    <text x="596" y="159">04  Reductions ≥20% of increases  →  Review modifications</text>
+  </g>
+
+  <!-- White table panel and restrained dividers match the other page captures -->
+  <rect x="1" y="184" width="1166" height="426" fill="#FFFFFF" stroke="#E6E6E6"/>
+  <text x="16" y="207" fill="#222222" font-size="15" font-weight="700">Awarding agency | prioritized review decisions</text>
+  <line x1="12" y1="224" x2="1156" y2="224" stroke="#E6E6E6"/>
+  <g fill="#003B70" font-size="10.5" font-weight="700">
+    <text x="16" y="252">AWARDING AGENCY</text>
+    <text x="224" y="252">ACTIONS</text>
+    <text x="294" y="252">PRIORITY</text>
+    <text x="376" y="252">REVIEW SIGNAL</text>
+    <text x="544" y="252">OFFER COVERAGE</text>
+    <text x="668" y="252">SINGLE-OFFER SHARE</text>
+    <text x="810" y="252">NEXT ACTION</text>
+  </g>
+  <line x1="12" y1="267" x2="1156" y2="267" stroke="#AFAFAF"/>
+  <text x="584" y="297" fill="#777777" font-size="13" font-style="italic" text-anchor="middle">Agency-level recommendations populate after Power BI model evaluation</text>
+  <g stroke="#F0F0F0">
+    <line x1="12" y1="323" x2="1156" y2="323"/>
+    <line x1="12" y1="365" x2="1156" y2="365"/>
+    <line x1="12" y1="407" x2="1156" y2="407"/>
+    <line x1="12" y1="449" x2="1156" y2="449"/>
+    <line x1="12" y1="491" x2="1156" y2="491"/>
+    <line x1="12" y1="533" x2="1156" y2="533"/>
+  </g>
+  <g fill="#003B70" font-size="12.5">
+    <text x="16" y="570">HIGH / MEDIUM / MONITOR  •  Minimum sample sizes apply  •  Apply procurement context before acting</text>
+  </g>
+  <g fill="#777777" font-size="11.5">
+    <text x="16" y="594">Design preview only — not an exported Power BI screenshot. Agency-level recommendations are not yet verified.</text>
+    <text x="16" y="640" font-size="10.5">Source: 500,000-action nonrandom Sep 2025 extract. Obligations are not payments; a single offer does not establish misconduct.</text>
+  </g>
+</g>
+</svg>

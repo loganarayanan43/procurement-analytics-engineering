@@ -58,7 +58,7 @@ Amounts are obligations, not payments. Offer-count results describe only records
 
 ## Power BI report
 
-The current Power BI project includes **four pages**. The first three screenshots below show an earlier Desktop layout; the new fourth-page image is a **design preview**, not a Power BI Desktop capture or evidence of successful refresh.
+The current Power BI project includes **four pages**. The first three screenshots below show the earlier Desktop layout. The fourth-page preview now follows the same white canvas, light-grey separators, dark-blue labels, and Power BI blue accents. It remains a **design preview**, not a Power BI Desktop capture or evidence of successful refresh.
 
 1. **Procurement Overview** — action and obligation totals, agency funding increases, and daily funding changes.
 2. **Supplier Analysis** — supplier-level funding and top-supplier concentration.
@@ -79,7 +79,7 @@ The current Power BI project includes **four pages**. The first three screenshot
 
 ### Prescriptive Analysis — Page 4 (design preview)
 
-![Prescriptive Analysis design preview — not a live Power BI screenshot](docs/images/prescriptive-analysis-preview.png)
+![Prescriptive Analysis design preview — not a live Power BI screenshot](docs/images/prescriptive-analysis-preview.svg)
 
 *The fourth page is included in the updated PBIP. This image is a design preview, not a verified Power BI Desktop screenshot. Desktop opening, rendering, calculations, and refresh remain untested.*
 
